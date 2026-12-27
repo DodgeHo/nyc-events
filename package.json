@@ -8,7 +8,7 @@
     "preview": "astro preview",
     "astro": "astro",
     "generate-types": "cf workers types",
-    "deploy": "npx wrangler deploy"
+    "deploy": "npx cf deploy"
   },
   "dependencies": {
     "@astrojs/cloudflare": "^15.0.0",
