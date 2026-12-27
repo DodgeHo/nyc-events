@@ -1,0 +1,13 @@
+---
+import { Alert, AlertDescription, AlertTitle } from "@/components/ui/alert"
+import { CheckCircle2Icon, InfoIcon } from "lucide-react"
+import { cn } from "@/lib/utils";
+---
+
+<Alert className={cn("border-sky-200 bg-sky-50 text-sky-900 dark:border-sky-900 dark:bg-sky-950 dark:text-sky-50")}>
+  <InfoIcon />
+  <AlertTitle>No events found</AlertTitle>
+  <AlertDescription>
+  Currently there are no planned parades listed by the NYC Office of CECM. Please check back later.
+  </AlertDescription>
+</Alert>

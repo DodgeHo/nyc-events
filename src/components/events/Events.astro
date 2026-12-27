@@ -2,6 +2,7 @@
 import EventCard from "../event-card/EventCard.astro";
 import type { Event } from "../../core/types/event.interface";
 import createApiQuery from "../../core/utils/create-api-query";
+import NoData from "../no-data/NoData.astro"
 const baseApiUrl = "https://data.cityofnewyork.us/resource/tvpp-9vvx.json";
 
 const requestQuery = createApiQuery({ limit: "100" });
@@ -12,5 +13,5 @@ const data = await response.json() as any;
 ---
 
 <div class="justify-center grid grid-cols-1 gap-4 md:grid-cols-2">
-  {data.map((event: Event) => <EventCard eventInfo={event} />)}
+  { data.length ? data.map((event: Event) => <EventCard eventInfo={event} />) : (<div class="m-x-auto"><NoData /></div>)}
 </div>
