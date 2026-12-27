@@ -1,6 +1,4 @@
 ---
-export const prerender = false;
-
 import EventCard from "../event-card/EventCard.astro";
 import type { Event } from "../../core/types/event.interface";
 import createApiQuery from "../../core/utils/create-api-query";
@@ -10,7 +8,7 @@ const requestQuery = createApiQuery({ limit: "100" });
 const reqUrl = encodeURI(`${baseApiUrl}${requestQuery}`);
 
 const response = await fetch(reqUrl);
-const data = await response.json();
+const data = await response.json() as any;
 ---
 
 <div class="justify-center grid grid-cols-1 gap-4 md:grid-cols-2">

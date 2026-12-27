@@ -1,5 +1,4 @@
 import { formatISO, startOfYear, endOfYear } from "date-fns";
-export const prerender = true;
 
 const whereQuery = (whereFilter: { prop: string, conditional: string, value: string }[]): string => {
   const filterQueries: string[] = whereFilter.map((filter) => `${filter.prop} ${filter.conditional} '${filter.value}'`);

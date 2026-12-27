@@ -9,10 +9,17 @@ import cloudflare from '@astrojs/cloudflare';
 
 // https://astro.build/config
 export default defineConfig({
-  vite: {
-    plugins: [tailwindcss()],
-  },
-
-  integrations: [react()],
+integrations: [react()],
   adapter: cloudflare(),
+  vite: {
+    resolve: {
+      dedupe: ['react', 'react-dom'],
+    },
+    plugins: [tailwindcss()], 
+    ssr: {
+      optimizeDeps: {
+        include: ['react', 'react-dom', 'react/jsx-runtime', 'react/jsx-dev-runtime'],
+      },
+    },
+  },
 });

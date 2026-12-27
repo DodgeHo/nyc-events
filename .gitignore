@@ -55,3 +55,4 @@ dist-ssr
 
 .wrangler/
 worker-configuration.d.ts
+.cloudflare/*

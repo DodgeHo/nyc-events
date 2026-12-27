@@ -1,5 +1,3 @@
-export const prerender = true;
-
 export const boroughBadgeStyle = (borough: string) => {
   const boroughNormalized = borough.toLowerCase();
 
