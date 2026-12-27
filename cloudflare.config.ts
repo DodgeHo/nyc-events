@@ -3,7 +3,7 @@ import * as entrypoint from '@astrojs/cloudflare/entrypoints/server' with { type
 
 export default defineConfig({
 	worker: {
-		name: "stale-satellite",
+		name: "nyc-events",
 		compatibilityDate: "2026-12-17",
 		compatibilityFlags: ['global_fetch_strictly_public'],
 		entrypoint,
