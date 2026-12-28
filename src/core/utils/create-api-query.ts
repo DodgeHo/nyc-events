@@ -19,7 +19,7 @@ const createApiQuery = (queryObj: { limit?: string, start?: string, end?: string
 
   if (queryObj.limit) {
     const startQueryDate: string = new Date(formatISO(startOfYear(new Date()))).toISOString().replace('Z', '');
-    const endQueryDate: string = new Date(formatISO(endOfYear(new Date()))).toISOString().replace('Z', '');
+    const endQueryDate: string = new Date(formatISO(endOfYear('2027'))).toISOString().replace('Z', '');
 
     query += `$limit=${queryObj.limit}&${orderQuery('start_date_time', 'ASC')}`;
     query += whereQuery([{ prop: 'event_type', conditional: 'like', value: 'Parade' }]);
