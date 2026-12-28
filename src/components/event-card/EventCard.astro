@@ -43,6 +43,7 @@ const endTime = format(endDate, "p");
         class="text-[15px] text-pretty underline text-blue-400 visited:text-purple-400"
         href=`https://www.google.com/maps/search/${encodeURIComponent(eventInfo.event_location?.split(",")[0] + "," + eventInfo.event_borough)}`
         target="_blank"
+        rel="noopener"
       >
         {eventInfo.event_location?.split(",")[0]}
       </a>

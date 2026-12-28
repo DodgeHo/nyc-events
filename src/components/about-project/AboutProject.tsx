@@ -60,7 +60,7 @@ export const AboutProject = () => {
             <p>
               No AI-generated code is leveraged in this project. This project is maintained by{" "}
               <a
-                href="https://github.com/chinjon"
+                href="https://www.instagram.com/_chin_jon/"
                 target="_blank"
                 rel="noopener"
                 className="underline"
