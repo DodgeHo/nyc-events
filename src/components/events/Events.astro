@@ -1,10 +1,21 @@
 ---
-const {eventData} = Astro.props;
+const { eventData } = Astro.props;
 import EventCard from "../event-card/EventCard.astro";
 import type { Event } from "../../core/types/event.interface";
-import NoData from "../no-data/NoData.astro"
+import NoData from "../no-data/NoData.astro";
 ---
 
-<div class="justify-center grid grid-cols-1 gap-4 md:grid-cols-2">
-  { eventData.length ? eventData.map((event: Event) => <EventCard eventInfo={event} />) : (<div class="m-x-auto"><NoData /></div>)}
+<div class="flex flex-col gap-5">
+  {eventData.length ? (
+    <div>
+      <h3>There are currently {eventData.length} upcoming events.</h3>
+    </div>
+  ) : (
+    <NoData />
+  )}
+  <div class="justify-center grid grid-cols-1 gap-4 md:grid-cols-2">
+    {eventData.length
+      ? eventData.map((event: Event) => <EventCard eventInfo={event} />)
+      : null}
+  </div>
 </div>
