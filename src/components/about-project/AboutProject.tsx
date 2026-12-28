@@ -58,7 +58,11 @@ export const AboutProject = () => {
               for the next month.
             </p>
             <p>
-              No AI-generated code is leveraged in this project. This project is maintained by{" "}
+              No AI-generated code is leveraged in this project (<a
+                href="https://github.com/chinjon/nyc-events"
+                target="_blank"
+                className="underline"
+                rel="noopener">see source code</a>). This project is maintained by{" "}
               <a
                 href="https://www.instagram.com/_chin_jon/"
                 target="_blank"
