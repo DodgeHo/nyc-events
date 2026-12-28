@@ -20,6 +20,7 @@ const orgs = [
     key: "bronx-defenders"
   },
   { label: "City Harvest", url: "https://www.cityharvest.org/", key: "city-harvest" },
+    { label: "The City Reporter", url: "https://www.thecityreporter.nyc/", key: "city-reporter" },
   { label: "Make the Road NY", url: "https://maketheroadny.org/", key: "make-the-road-ny"},
   { label: "New York Immigrant Coalition", url: "https://www.nyic.org/", key: "new-york-immigrant-coalition" },
   { label: "Think!Chinatown", url: "https://www.thinkchinatown.org/", key: "think-chinatown" },
