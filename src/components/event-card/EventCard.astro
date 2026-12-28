@@ -23,23 +23,35 @@ const dateYear = format(startDate, "yyyy");
 
 const startTime = format(startDate, "p");
 const endTime = format(endDate, "p");
-
 ---
 
 <Card>
   <CardHeader>
     <CardTitle>{`${dateMonth} ${dateDay} ${dateYear}`} </CardTitle>
-    <CardDescription>{startTime} - {endTime}</CardDescription>
+    <CardDescription>
+      {startTime} - {endTime}
+    </CardDescription>
   </CardHeader>
   <CardContent className="flex flex-col gap-2">
-    <p class="text-lg font-semibold text-pretty text-balance">{eventInfo.event_name}</p>
+    <p class="text-lg font-semibold text-pretty text-balance">
+      {eventInfo.event_name}
+    </p>
     <Separator />
-    <p class="text-[15px] text-pretty">{eventInfo.event_location?.split(",")[0]}</p>
+    <span>
+      📍
+      <a
+        class="text-[15px] text-pretty underline text-blue-400 visited:text-purple-400"
+        href=`https://www.google.com/maps/search/${encodeURIComponent(eventInfo.event_location?.split(",")[0] + "," + eventInfo.event_borough)}`
+        target="_blank"
+      >
+        {eventInfo.event_location?.split(",")[0]}
+      </a>
+    </span>
   </CardContent>
   <CardFooter className="flex flex-row gap-2">
-    <Badge className={cn(boroughBadgeStyle(eventInfo.event_borough))}
-      >{eventInfo.event_borough}</Badge
-    >
+    <Badge className={cn(boroughBadgeStyle(eventInfo.event_borough))}>
+      {eventInfo.event_borough}
+    </Badge>
     <!-- <Badge>{eventInfo.event_type}</Badge> -->
   </CardFooter>
 </Card>
