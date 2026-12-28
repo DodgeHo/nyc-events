@@ -19,7 +19,6 @@ const orgs = [
     url: "https://www.bronxdefenders.org/",
     key: "bronx-defenders"
   },
-  { label: "Bronx Documentary Center", url: "https://www.bronxdoc.org/", key: "bronx-documentary-center" },
   { label: "City Harvest", url: "https://www.cityharvest.org/", key: "city-harvest" },
   { label: "Make the Road NY", url: "https://maketheroadny.org/", key: "make-the-road-ny"},
   { label: "New York Immigrant Coalition", url: "https://www.nyic.org/", key: "new-york-immigrant-coalition" },
